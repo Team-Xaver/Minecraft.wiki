@@ -1,1 +1,2 @@
-Welcome to the Minecraft wiki!
+Realms サーバを利用しています。
+そのため完全ホワイトリスト制です。
